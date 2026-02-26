@@ -1,6 +1,6 @@
 {
   "generatedAt": "2026-02-08T00:00:00.000Z",
-  "total": 946,
+  "total": 947,
   "skills": [
     {
       "id": "00-andruia-consultant",
@@ -21072,6 +21072,31 @@
         "experience"
       ],
       "path": "skills/telegram-mini-app/SKILL.md"
+    },
+    {
+      "id": "temporal-golang-pro",
+      "name": "temporal-golang-pro",
+      "description": "Use when building durable distributed systems with Temporal Go SDK. Covers deterministic workflow rules, mTLS worker configs, and advanced patterns.",
+      "category": "security",
+      "tags": [
+        "temporal",
+        "golang"
+      ],
+      "triggers": [
+        "temporal",
+        "golang",
+        "pro",
+        "building",
+        "durable",
+        "distributed",
+        "go",
+        "sdk",
+        "covers",
+        "deterministic",
+        "rules",
+        "mtls"
+      ],
+      "path": "skills/temporal-golang-pro/SKILL.md"
     },
     {
       "id": "temporal-python-pro",
